@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Five ingredient combo">
+  <rect width="400" height="400" fill="#FAF6EC"/>
+  <rect x="36" y="128" width="58" height="144" rx="14" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="5"/>
+  <rect x="104" y="128" width="58" height="144" rx="14" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="5"/>
+  <rect x="172" y="128" width="58" height="144" rx="14" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="5"/>
+  <rect x="240" y="128" width="58" height="144" rx="14" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="5"/>
+  <rect x="308" y="128" width="58" height="144" rx="14" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="5"/>
+  <circle cx="65" cy="200" r="12" fill="#C4A574"/>
+  <circle cx="133" cy="200" r="12" fill="#E5A11C"/>
+  <circle cx="201" cy="200" r="12" fill="#8C6239"/>
+  <circle cx="269" cy="200" r="12" fill="#A35A2C"/>
+  <circle cx="337" cy="200" r="12" fill="#2B1D16"/>
+</svg>

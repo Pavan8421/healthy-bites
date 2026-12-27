@@ -1,0 +1,28 @@
+:root {
+  --bg: #faf6ec;
+  --surface: #ffffff;
+  --border: #ede5d0;
+  --input-border: #d9cfb4;
+  --text: #2b1d16;
+  --muted: #5f6355;
+  --green: #23402b;
+  --green-accent: #4f7a3a;
+  --green-soft: #38573f;
+  --gold: #b7790a;
+  --gold-cta: #e5a11c;
+  --gold-hero: #f2b73b;
+  --combo-bg: #f3e3bc;
+  --photo-bg: #f4eedd;
+  --note: #3f6b2c;
+  --danger: #8c3a2f;
+  --hero-copy: #dde6d6;
+  --footer: #2b1d16;
+  --admin-panel: #2f4f37;
+  --admin-line: #6f8f73;
+
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", "Segoe UI", sans-serif;
+
+  --content-width: 1184px;
+  --radius: 20px;
+}

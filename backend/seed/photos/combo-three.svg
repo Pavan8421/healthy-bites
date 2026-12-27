@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Three ingredient combo">
+  <rect width="400" height="400" fill="#FAF6EC"/>
+  <rect x="58" y="118" width="84" height="164" rx="18" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <rect x="158" y="118" width="84" height="164" rx="18" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <rect x="258" y="118" width="84" height="164" rx="18" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <circle cx="100" cy="200" r="18" fill="#C4A574"/>
+  <circle cx="200" cy="200" r="18" fill="#E5A11C"/>
+  <circle cx="300" cy="200" r="18" fill="#8C6239"/>
+</svg>

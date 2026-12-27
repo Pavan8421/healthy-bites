@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sunflower seeds">
+  <rect width="400" height="400" fill="#FAF6EC"/>
+  <ellipse cx="200" cy="250" rx="118" ry="42" fill="#EDE5D0"/>
+  <ellipse cx="200" cy="214" rx="112" ry="78" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <ellipse cx="170" cy="204" rx="12" ry="28" fill="#5C4A32" transform="rotate(-20 170 204)"/>
+  <ellipse cx="170" cy="204" rx="6" ry="20" fill="#E5A11C" transform="rotate(-20 170 204)"/>
+  <ellipse cx="206" cy="194" rx="12" ry="28" fill="#5C4A32" transform="rotate(10 206 194)"/>
+  <ellipse cx="206" cy="194" rx="6" ry="20" fill="#F2B73B" transform="rotate(10 206 194)"/>
+  <ellipse cx="230" cy="224" rx="12" ry="26" fill="#5C4A32" transform="rotate(26 230 224)"/>
+  <ellipse cx="186" cy="230" rx="11" ry="24" fill="#5C4A32" transform="rotate(-6 186 230)"/>
+</svg>

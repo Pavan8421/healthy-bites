@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Cocoa nibs">
+  <rect width="400" height="400" fill="#FAF6EC"/>
+  <ellipse cx="200" cy="250" rx="118" ry="42" fill="#EDE5D0"/>
+  <ellipse cx="200" cy="214" rx="112" ry="78" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <rect x="156" y="188" width="22" height="16" rx="4" fill="#5A3324" transform="rotate(-16 167 196)"/>
+  <rect x="190" y="180" width="24" height="16" rx="4" fill="#6B3D2A" transform="rotate(12 202 188)"/>
+  <rect x="214" y="214" width="22" height="15" rx="4" fill="#4E2C1F" transform="rotate(24 225 221)"/>
+  <rect x="174" y="220" width="20" height="14" rx="4" fill="#7A4630" transform="rotate(-8 184 227)"/>
+</svg>

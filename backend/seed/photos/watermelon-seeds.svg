@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Watermelon seeds">
+  <rect width="400" height="400" fill="#FAF6EC"/>
+  <ellipse cx="200" cy="250" rx="118" ry="42" fill="#EDE5D0"/>
+  <ellipse cx="200" cy="214" rx="112" ry="78" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <ellipse cx="168" cy="206" rx="16" ry="26" fill="#2B1D16" transform="rotate(-18 168 206)"/>
+  <ellipse cx="206" cy="196" rx="16" ry="26" fill="#3A2A22" transform="rotate(12 206 196)"/>
+  <ellipse cx="232" cy="222" rx="15" ry="24" fill="#2B1D16" transform="rotate(28 232 222)"/>
+  <ellipse cx="184" cy="232" rx="14" ry="22" fill="#3A2A22" transform="rotate(-8 184 232)"/>
+</svg>

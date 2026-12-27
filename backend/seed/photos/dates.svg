@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Dates">
+  <rect width="400" height="400" fill="#FAF6EC"/>
+  <ellipse cx="200" cy="250" rx="118" ry="42" fill="#EDE5D0"/>
+  <ellipse cx="200" cy="214" rx="112" ry="78" fill="#F4EEDD" stroke="#D9CFB4" stroke-width="6"/>
+  <ellipse cx="168" cy="210" rx="28" ry="18" fill="#8C4A24" transform="rotate(-18 168 210)"/>
+  <ellipse cx="206" cy="196" rx="30" ry="18" fill="#A35A2C" transform="rotate(8 206 196)"/>
+  <ellipse cx="230" cy="226" rx="28" ry="17" fill="#7A3E1C" transform="rotate(22 230 226)"/>
+  <ellipse cx="188" cy="232" rx="26" ry="16" fill="#9A5228" transform="rotate(-4 188 232)"/>
+</svg>
