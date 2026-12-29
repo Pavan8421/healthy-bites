@@ -536,11 +536,6 @@ img {
   min-width: 0;
 }
 
-.sample-label {
-  font-size: 13px;
-  color: var(--muted);
-}
-
 .rv {
   overflow: hidden;
 }

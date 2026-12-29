@@ -17,6 +17,7 @@ TEST_DATABASE_URL = os.environ.get(
 TEST_ADMIN_EMAIL = "tulasivyshnu@gmail.com"
 TEST_ADMIN_PASSWORD = "test-admin-password"
 
+os.environ["APP_ENV"] = "development"
 os.environ["DATABASE_URL"] = TEST_DATABASE_URL
 os.environ["ADMIN_EMAIL"] = TEST_ADMIN_EMAIL
 os.environ["ADMIN_PASSWORD"] = TEST_ADMIN_PASSWORD

@@ -277,7 +277,7 @@ Placeholder rule for non-almond larger sizes: `250g = 2.1 × 100g`, `500g = 4 ×
 
 The combo packing notes above are for the default 100 g size shown on first paint. The shop may still display `short_description` as stored. Admin can edit that text.
 
-Seed four approved sample reviews from the redesign so the home page is not empty. Seed photos ship with the repo under `backend/seed/photos/` and are served as static files.
+In development only, seed four approved sample reviews from the redesign so the home page is not empty. Seed photos ship with the repo under `backend/seed/photos/` and are served as static files.
 
 Home favourites, in order:
 

@@ -201,6 +201,10 @@ def seed_catalog(db: Session) -> None:
 
 
 def seed_reviews(db: Session) -> None:
+    if get_settings().app_env != "development":
+        logger.info("Skipping sample reviews outside development")
+        return
+
     existing = db.scalar(select(func.count()).select_from(Review)) or 0
     if existing:
         logger.info("Reviews already seeded (%s); skipping", existing)

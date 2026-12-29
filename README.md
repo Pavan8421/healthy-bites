@@ -129,7 +129,8 @@ source .venv/bin/activate
 python -m app.seed
 ```
 
-- Inserts 13 products and 4 approved sample reviews if those tables are empty
+- Inserts 13 products if the products table is empty
+- Inserts 4 approved sample reviews only when `APP_ENV=development` and the reviews table is empty
 - Seeds admin `tulasivyshnu@gmail.com` only when `ADMIN_PASSWORD` is set
 - Photo files live in `backend/seed/photos/` and are served at `/seed-photos/...`
 

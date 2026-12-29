@@ -87,6 +87,18 @@ def test_favourites_returns_four_seed_products(client: TestClient) -> None:
     assert [item["slug"] for item in response.json()] == FAVOURITE_SLUGS
 
 
+def test_sample_reviews_are_only_seeded_in_development(db_session: Session, monkeypatch) -> None:
+    from sqlalchemy import delete, func
+
+    from app.seed import seed_reviews
+
+    monkeypatch.setattr(get_settings(), "app_env", "production")
+    db_session.execute(delete(Review))
+    seed_reviews(db_session)
+    assert db_session.scalar(select(func.count()).select_from(Review)) == 0
+    db_session.rollback()
+
+
 def test_review_submit_stays_unapproved(client: TestClient, db_session: Session) -> None:
     response = client.post(
         "/api/reviews",

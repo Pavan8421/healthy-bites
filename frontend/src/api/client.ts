@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "";
+const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
 
 export class ApiError extends Error {
   status: number;
@@ -103,7 +103,7 @@ export function resolvePhotoUrl(photoUrl: string | null): string {
   try {
     const parsed = new URL(photoUrl, window.location.origin);
     if (parsed.pathname.startsWith("/seed-photos/")) {
-      return parsed.pathname;
+      return `${API_BASE}${parsed.pathname}`;
     }
   } catch {
     return photoUrl;

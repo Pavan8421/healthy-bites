@@ -154,22 +154,23 @@ export function HomePage() {
 
       {!loading && !error ? (
         <div className="home-lower">
-          <section className="reviews-block">
-            <h2>What customers say</h2>
-            <span className="sample-label">Sample reviews</span>
-            <div className="rv">
-              <div className="rv-track">
-                {reviews.map((review) => (
-                  <ReviewCard key={review.id} review={review} />
-                ))}
-                <div aria-hidden="true" className="rv-copy">
+          {reviews.length ? (
+            <section className="reviews-block">
+              <h2>What customers say</h2>
+              <div className="rv">
+                <div className="rv-track">
                   {reviews.map((review) => (
-                    <ReviewCard key={`copy-${review.id}`} review={review} />
+                    <ReviewCard key={review.id} review={review} />
                   ))}
+                  <div aria-hidden="true" className="rv-copy">
+                    {reviews.map((review) => (
+                      <ReviewCard key={`copy-${review.id}`} review={review} />
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          </section>
+            </section>
+          ) : null}
           <FeedbackForm />
         </div>
       ) : null}

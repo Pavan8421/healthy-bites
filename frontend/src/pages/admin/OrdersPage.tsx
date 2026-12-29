@@ -57,6 +57,9 @@ export function OrdersPage() {
             type="button"
             className={item.value === filter ? "admin-filter admin-filter-active" : "admin-filter"}
             onClick={() => {
+              if (item.value === filter) {
+                return;
+              }
               setFilter(item.value);
               setLoading(true);
             }}
